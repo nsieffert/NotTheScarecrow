@@ -59,3 +59,35 @@ ul li a:hover {
     padding-top: 5px;
     padding-left: 5px;
 }
+
+/*apologetics wheel styling - welcome page*/
+
+.apol-wheel {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    top: 10%;
+    align-items: center;
+    animation: rotate-repeat 20s infinite;
+}
+.apol-wheel .wheel-spacer {
+    visibility: hidden;
+    flex-grow: 1;
+    max-width: 350px;
+    min-width: 50px;
+}
+
+.wheel-image {
+    max-width: 900px;
+}
+
+@keyframes rotate-repeat {
+	0% {Transform: rotatez(0deg)}
+    25% {Transform: rotatez(90deg)}
+    50% {Transform: rotatez(180deg)}
+    75% {Transform: rotatez(270deg)}
+    100% {Transform: rotatez(360deg)}
+
+}
