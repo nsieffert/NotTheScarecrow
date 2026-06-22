@@ -61,15 +61,13 @@ ul li a:hover {
 }
 
 /*apologetics wheel styling - welcome page*/
-
 .apol-wheel {
     position: absolute;
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    top: 10%;
-    align-items: center;
+    top: 18%;
     animation: rotate-repeat 20s infinite;
 }
 .apol-wheel .wheel-spacer {
@@ -89,5 +87,65 @@ ul li a:hover {
     50% {Transform: rotatez(180deg)}
     75% {Transform: rotatez(270deg)}
     100% {Transform: rotatez(360deg)}
+}
+/*apol buttons styling*/
+.apol-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-left: 10%;
+    margin-right: 10%;
+    align-items: center;
+    padding-top: 2%;
+    max-width: 100%;
+    top: 10%;
+}
 
+.godbutton {
+    animation: god-highlight 20s ease-out infinite;
+}
+
+.jesusbutton {
+    animation: jesus-highlight 20s infinite;
+}
+
+.resbutton {
+    animation: res-highlight 20s infinite;
+}
+
+.biblebutton {
+    animation: bible-highlight 20s infinite;
+}
+
+@keyframes god-highlight {
+    0% {Transform: scale(1)}
+    2% {Transform: scale(1)}
+    25% {Transform: scale(1)}
+    50% {Transform: scale(1)}
+    75% {Transform: scale(1)}
+    100% {Transform: scale(1.3)}
+}
+
+@keyframes bible-highlight {
+    0% {Transform: scale(1)}
+    25% {Transform: scale(1)}
+    50% {Transform: scale(1)}
+    75% {Transform: scale(1.3)}
+    100% {Transform: scale(1)}
+}
+
+@keyframes res-highlight {
+    0% {Transform: scale(1)}
+    25% {transform: scale(1)}
+    50% {Transform: scale(1.3)}
+    75% {Transform: scale(1)}
+    100% {Transform: scale(1)}
+}
+
+@keyframes jesus-highlight {
+    0% {Transform: scale(1)}
+    25% {Transform: scale(1.3)}
+    50% {transform: scale(1)}
+    75% {Transform: scale(1)}
+    100% {Transform: scale(1)}
 }
